@@ -1,7 +1,7 @@
 This is my first Git file.
 This change was made on GitHub.
 This change was made on ec2.
-Hi this is Shashank TJ from Bengaluru.
+Hi this is Shashank TJ from Bengaluru Karnataka.
 I have completed my Engineering in Computer Engineering.
 Doing my additional course at Besant Technologies, kalyan nagar.
 Currently searching for an IT job in the industry.
